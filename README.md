@@ -1,6 +1,6 @@
 # AntiStallCodex
 
-A Codex Desktop Stop-hook sprint gate that keeps autonomous work from ending early.
+AntiStallCodex is a Codex Desktop stop hook that keeps developers' autonomous work from ending early. [A Fork Commons project](https://forkcommons.org/projects/antistallcodex.html).
 
 Version 0.1.0 - MIT licensed - built for Codex Desktop and Codex hooks
 
